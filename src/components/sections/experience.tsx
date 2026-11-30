@@ -33,12 +33,11 @@ export function ExperienceSection() {
               period={item.period}
               points={item.points}
               tags={item.technologies}
-              actions={
-                item.activityPhotos ? (
-                  <ExperiencePhotosDialog experience={item} />
-                ) : undefined
-              }
-            />
+            >
+              {item.activityPhotos && item.activityPhotos.length > 0 && (
+                <ExperiencePhotosDialog experience={item} />
+              )}
+            </TimelineCard>
           ))}
         </div>
       </div>

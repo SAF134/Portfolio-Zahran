@@ -13,6 +13,7 @@ export interface TimelineCardProps {
   points?: string[];
   tags?: string[];
   actions?: React.ReactNode;
+  children?: React.ReactNode;
 }
 
 export function TimelineCard({
@@ -26,6 +27,7 @@ export function TimelineCard({
   points,
   tags,
   actions,
+  children,
 }: TimelineCardProps) {
   return (
     <article className="group border-border bg-card rounded-2xl border-2 p-5 shadow-[4px_4px_0_0_var(--border)] transition-all duration-200 hover:-translate-y-1 hover:shadow-[6px_6px_0_0_var(--border)] md:p-6">
@@ -122,6 +124,11 @@ export function TimelineCard({
             </Badge>
           ))}
         </div>
+      )}
+
+      {/* Konten Tambahan / Galeri (Bila ada) */}
+      {children && (
+        <div className="border-border/40 mt-5 border-t pt-4">{children}</div>
       )}
 
       {/* Tombol Aksi Tambahan (Bila ada) */}
