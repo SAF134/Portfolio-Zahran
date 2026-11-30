@@ -128,11 +128,11 @@ export const CERTIFICATES_DATA: Record<Language, CertificateItem[]> = {
     },
     {
       id: "cert-8",
-      title: "Sertifikat Partisipasi ULBI Global Lecture",
-      issuer: "Diktisaintek Berdampak",
+      title: "Sertifikat ULBI Global Lecture #2: Supply Chain Risk Management",
+      issuer: "Universitas Logistik dan Bisnis Internasional (ULBI)",
       date: "8 Agustus 2025",
       description:
-        "Dokumen ini merupakan sertifikat apresiasi atas partisipasi aktif dalam Global Lecture 2025 yang diadakan oleh Diktisaintek Berdampak. Acara ini menghadirkan berbagai pembicara ahli dari berbagai negara untuk berbagi wawasan dan pengetahuan dalam bidang yang relevan dengan perkembangan global.",
+        "Sertifikat partisipasi aktif dalam kegiatan internasional ULBI Global Lecture #2 yang dibawakan oleh Guru Besar Tamu (Adjunct Professors) Universitas Logistik dan Bisnis Internasional dengan topik 'Supply Chain Risk Management'. Membahas strategi mitigasi dan pengelolaan risiko disrupsi dalam rantai pasok global modern untuk menjaga ketahanan dan kelancaran operasional logistik.",
       thumbnailUrl:
         "/images/E-Sertifikat ULBI GLobal Lecture 2025 - Iftikar Muhamad Zahran  (1)_page-0001.jpg",
       fullImageUrl:
@@ -142,14 +142,15 @@ export const CERTIFICATES_DATA: Record<Language, CertificateItem[]> = {
     },
     {
       id: "cert-9",
-      title: "Sertifikat Apresiasi Goes To Campus 2025",
-      issuer: "Universitas Logistik dan Bisnis Internasional",
+      title:
+        "Sertifikat LNSW Goes To Campus: Digitalisasi Ekspor, Impor, dan Logistik",
+      issuer: "Lembaga National Single Window (LNSW) & ULBI",
       date: "4 November 2025",
       description:
-        "Dokumen ini merupakan sertifikat apresiasi atas partisipasi dalam acara Goes To Campus 2025 yang diadakan oleh Universitas Logistik dan Bisnis Internasional. Acara ini menghadirkan berbagai pembicara ahli dari berbagai negara untuk berbagi wawasan dan pengetahuan dalam bidang yang relevan dengan perkembangan global.",
-      thumbnailUrl: "/images/Iftikar Muhamad Zahran (6)_page-0001.jpg",
-      fullImageUrl: "/images/Iftikar Muhamad Zahran (6)_page-0001.jpg",
-      pdfUrl: "/images/Iftikar Muhamad Zahran (6)_page-0001.jpg",
+        "Sertifikat apresiasi sebagai peserta kegiatan LNSW Goes To Campus yang diselenggarakan bersama oleh Lembaga National Single Window (LNSW) Kementerian Keuangan dan Universitas Logistik dan Bisnis Internasional di Auditorium ULBI. Mengusung tema 'Digitalisasi Ekspor, Impor, dan Logistik', kegiatan ini mendalami integrasi sistem data nasional, penyederhanaan izin kepabeanan, serta transformasi digital dalam tata kelola perdagangan internasional dan logistik.",
+      thumbnailUrl: "/images/Iftikar Muhamad Zahran (6)_page-0001 (1).jpg",
+      fullImageUrl: "/images/Iftikar Muhamad Zahran (6)_page-0001 (1).jpg",
+      pdfUrl: "/images/Iftikar Muhamad Zahran (6)_page-0001 (1).jpg",
     },
     {
       id: "cert-10",
@@ -164,6 +165,29 @@ export const CERTIFICATES_DATA: Record<Language, CertificateItem[]> = {
         "/images/Sertifikat_Iftikar-Muhamad-Zahran_Pelatihan SMK3_page-0003.jpg",
       pdfUrl:
         "/images/Sertifikat_Iftikar-Muhamad-Zahran_Pelatihan SMK3_page-0003.jpg",
+    },
+    {
+      id: "cert-11",
+      title: "Sertifikat TOEFL Prediction Test (Skor: 457)",
+      issuer:
+        "Pusat Bahasa Universitas Logistik dan Bisnis Internasional (ULBI)",
+      date: "21 Juli 2025",
+      description:
+        "Sertifikat hasil tes TOEFL Prediction yang diselenggarakan oleh Pusat Bahasa Universitas Logistik dan Bisnis Internasional (ULBI) dengan nomor sertifikat 0682/MANPBIO-ULBI/SRT/VII/2025. Memperoleh skor keseluruhan (Overall Score) sebesar 457, dengan rincian kompetensi: Listening Comprehension: 44, Structure and Written Expression: 50, dan Reading Comprehension: 43.",
+      thumbnailUrl: "/images/TOEFL_Iftikar-Muhamad-Zahran.jpg",
+      fullImageUrl: "/images/TOEFL_Iftikar-Muhamad-Zahran.jpg",
+      pdfUrl: "/images/TOEFL_Iftikar-Muhamad-Zahran.jpg",
+    },
+    {
+      id: "cert-12",
+      title: "Sertifikat Formulas and Functions in Microsoft Excel",
+      issuer: "AmanExcel",
+      date: "28 November 2026",
+      description:
+        "Sertifikat partisipasi kelas online dan webinar Formulas and Functions in Microsoft Excel (No: 038/ATRFME/011/XI/2026) yang diselenggarakan oleh AmanExcel. Materi mencakup konsep fundamental rumus dan fungsi Excel, perbedaan formula dan fungsi, referensi sel (relatif, absolut, campuran), struktur penulisan sintaks, contoh aplikasi praktis di industri, analisis error umum, dan tips penggunaan aman untuk pengolahan serta analisis data secara dinamis dan profesional.",
+      thumbnailUrl: "/images/WhatsApp Image 2026-11-28 at 23.35.57.jpg",
+      fullImageUrl: "/images/WhatsApp Image 2026-11-28 at 23.35.57.jpg",
+      pdfUrl: "/images/WhatsApp Image 2026-11-28 at 23.35.57.jpg",
     },
   ],
   en: [
@@ -261,11 +285,11 @@ export const CERTIFICATES_DATA: Record<Language, CertificateItem[]> = {
     },
     {
       id: "cert-8",
-      title: "ULBI Global Lecture Participation Certificate",
-      issuer: "Diktisaintek Berdampak",
+      title: "ULBI Global Lecture #2: Supply Chain Risk Management Certificate",
+      issuer: "Universitas Logistik dan Bisnis Internasional (ULBI)",
       date: "August 8, 2025",
       description:
-        "Certificate of active participation in Global Lecture 2025 hosted by Diktisaintek Berdampak, engaging with international expert speakers on global supply chain and logistics advancements.",
+        "Certificate of active participation in the ULBI Global Lecture #2 delivered by Adjunct Professors of Universitas Logistik dan Bisnis Internasional on 'Supply Chain Risk Management'. Focused on identifying, mitigating, and managing disruption risks across global supply chains to maintain operational logistics resilience.",
       thumbnailUrl:
         "/images/E-Sertifikat ULBI GLobal Lecture 2025 - Iftikar Muhamad Zahran  (1)_page-0001.jpg",
       fullImageUrl:
@@ -275,14 +299,15 @@ export const CERTIFICATES_DATA: Record<Language, CertificateItem[]> = {
     },
     {
       id: "cert-9",
-      title: "Goes To Campus 2025 Appreciation Certificate",
-      issuer: "Universitas Logistik dan Bisnis Internasional",
+      title:
+        "LNSW Goes To Campus: Export, Import, and Logistics Digitalization Certificate",
+      issuer: "Indonesia National Single Window (LNSW) & ULBI",
       date: "November 4, 2025",
       description:
-        "Certificate of participation and contribution in the Goes To Campus 2025 program at Universitas Logistik dan Bisnis Internasional, exploring modern competencies in industry-academia collaboration.",
-      thumbnailUrl: "/images/Iftikar Muhamad Zahran (6)_page-0001.jpg",
-      fullImageUrl: "/images/Iftikar Muhamad Zahran (6)_page-0001.jpg",
-      pdfUrl: "/images/Iftikar Muhamad Zahran (6)_page-0001.jpg",
+        "Certificate of appreciation as a participant in LNSW Goes To Campus hosted by the Indonesia National Single Window (Ministry of Finance) and Universitas Logistik dan Bisnis Internasional. Centered on 'Export, Import, and Logistics Digitalization', exploring single-window digital trade compliance, customs data synchronization, and modern logistics management.",
+      thumbnailUrl: "/images/Iftikar Muhamad Zahran (6)_page-0001 (1).jpg",
+      fullImageUrl: "/images/Iftikar Muhamad Zahran (6)_page-0001 (1).jpg",
+      pdfUrl: "/images/Iftikar Muhamad Zahran (6)_page-0001 (1).jpg",
     },
     {
       id: "cert-10",
@@ -297,6 +322,29 @@ export const CERTIFICATES_DATA: Record<Language, CertificateItem[]> = {
         "/images/Sertifikat_Iftikar-Muhamad-Zahran_Pelatihan SMK3_page-0003.jpg",
       pdfUrl:
         "/images/Sertifikat_Iftikar-Muhamad-Zahran_Pelatihan SMK3_page-0003.jpg",
+    },
+    {
+      id: "cert-11",
+      title: "TOEFL Prediction Test Certificate (Score: 457)",
+      issuer:
+        "Language Center of Universitas Logistik dan Bisnis Internasional (ULBI)",
+      date: "July 21, 2025",
+      description:
+        "Certificate of completion for the TOEFL Prediction Test administered by the Language Center of Universitas Logistik dan Bisnis Internasional (Certificate No: 0682/MANPBIO-ULBI/SRT/VII/2025). Achieved an overall score of 457, comprising Listening Comprehension: 44, Structure and Written Expression: 50, and Reading Comprehension: 43.",
+      thumbnailUrl: "/images/TOEFL_Iftikar-Muhamad-Zahran.jpg",
+      fullImageUrl: "/images/TOEFL_Iftikar-Muhamad-Zahran.jpg",
+      pdfUrl: "/images/TOEFL_Iftikar-Muhamad-Zahran.jpg",
+    },
+    {
+      id: "cert-12",
+      title: "Formulas and Functions in Microsoft Excel Certificate",
+      issuer: "AmanExcel",
+      date: "November 28, 2026",
+      description:
+        "Certificate of participation for completing the Formulas and Functions in Microsoft Excel webinar (No: 038/ATRFME/011/XI/2026) by AmanExcel. Covered core concepts of formulas vs. functions, cell referencing (relative, absolute, mixed), formula syntax architecture, real-world data processing applications, error troubleshooting, and best practices for dynamic data analysis.",
+      thumbnailUrl: "/images/WhatsApp Image 2026-11-28 at 23.35.57.jpg",
+      fullImageUrl: "/images/WhatsApp Image 2026-11-28 at 23.35.57.jpg",
+      pdfUrl: "/images/WhatsApp Image 2026-11-28 at 23.35.57.jpg",
     },
   ],
 };
